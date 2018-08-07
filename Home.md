@@ -1,0 +1,10 @@
+Welcome to the kong_consul wiki!
+1.组件介绍
+  kong
+  consul
+  swagger-ui
+  redis
+  mysql
+
+2.架构图
+  java、PHP添加注解、python添加装饰器，扫描要加入api的接口信息，生成静态文件或导入缓存，最后同步到数据库。
