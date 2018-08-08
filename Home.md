@@ -3,8 +3,8 @@ Welcome to the kong_consul wiki!
 1.组件介绍
   kong(启动后端监控检查)
   consul
-  fabio 
   swagger-ui
+
   oauth
   redis
   mysql
