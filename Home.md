@@ -6,6 +6,7 @@ Welcome to the kong_consul wiki!
   swagger-ui
   prometheus
   oauth
+  storm
   redis
   mysql
   Actuator(spring boot)健康检查 
