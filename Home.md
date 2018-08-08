@@ -4,7 +4,7 @@ Welcome to the kong_consul wiki!
   kong(启动后端监控检查)
   consul
   swagger-ui
-
+  prometheus
   oauth
   redis
   mysql
