@@ -14,3 +14,5 @@ Welcome to the kong_consul wiki!
 2.架构图
   java、PHP添加注解、python添加装饰器，扫描要加入api的接口信息，生成静态文件或导入缓存，最后同步到数据库，此处参考swagger设计。
   
+3.大数据
+Beam
